@@ -25,7 +25,9 @@ StartMenu_Pokemon::
 	jr nc, .chosePokemon
 .exitMenu
 	call GBPalWhiteOutWithDelay3
-	call ReloadTilesetTilePatterns ;CHS_Fix 28
+	; Restore Chinese party-name map tiles and sprites in one LCD-off interval.
+	call DisableLCD
+	call LoadTilesetTilePatternData
 	call RestoreScreenTilesAndReloadTilePatterns
 	call LoadGBPal
 	jp RedisplayStartMenu

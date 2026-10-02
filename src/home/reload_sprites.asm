@@ -8,7 +8,11 @@ ReloadMapSpriteTilePatterns::
 	push hl
 	xor a
 	ld [wSpriteSetID], a
-	call DisableLCD
+	; Party-menu return has already disabled the LCD to restore map tiles.
+	; Do not wait for VBlank again while the PPU is stopped.
+	ldh a, [rLCDC]
+	bit 7, a
+	call nz, DisableLCD
 	call InitMapSprites
 	call EnableLCD
 	pop hl
