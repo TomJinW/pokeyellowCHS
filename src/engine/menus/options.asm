@@ -461,7 +461,12 @@ OptionsControl:
 	scf
 	ret
 .doNotWrapAround
-	cp $6 ;cp $6 ;cp $4
+	; On DMG, skip the hidden color option (6).
+	ldh a, [hGBC]
+	and a
+	jr nz, .regularIncrement
+	ld a, [hl]
+	cp $5
 	jr c, .regularIncrement
 	ld [hl], $6
 .regularIncrement
@@ -472,7 +477,12 @@ OptionsControl:
 	ld a, [hl]
 	cp $7
 	jr nz, .doNotMoveCursorToPrintOption
-	ld [hl], $6 ; Color is the option immediately above Cancel.
+	ld [hl], $5 ; PM Names is above Cancel when Color is hidden.
+	ldh a, [hGBC]
+	and a
+	jr z, .upFromCancelDone
+	inc [hl] ; GBC: select Color.
+.upFromCancelDone
 	scf
 	ret
 .doNotMoveCursorToPrintOption
