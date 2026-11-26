@@ -32,8 +32,10 @@ AskName:
 	ld a, [wIsInBattle]
 	and a
 	jr nz, .inBattle
+	; Restore both tile sets before restarting LCD; keep the Buffer1 restore below.
+	call DisableLCD
+	call LoadTilesetTilePatternData
 	call ReloadMapSpriteTilePatterns
-	call ReloadTilesetTilePatterns
 .inBattle
 	call LoadScreenTilesFromBuffer1
 	pop hl
@@ -61,8 +63,10 @@ DisplayNameRaterScreen::
 	ld [wNamingScreenType], a
 	call DisplayNamingScreen
 	call GBPalWhiteOutWithDelay3
+	; Keep LCD off while restoring map and sprite tiles.
+	call DisableLCD
+	call LoadTilesetTilePatternData
 	call RestoreScreenTilesAndReloadTilePatterns
-	call ReloadTilesetTilePatterns
 	call LoadGBPal
 	ld a, [wStringBuffer]
 	cp CHARVAL("@")
