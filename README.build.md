@@ -142,3 +142,7 @@ pokeyellowCHS/buildYJP(精灵宝可梦皮卡丘)
 	
 	
 	
+
+## 设置菜单版本号
+
+在 `src/constants/version.asm` 中修改 `CHS_VERSION`，例如 `v121`。三个黄版分支使用同一常量文件内容，版本号显示在“结束”行右侧，不再从 `src/xlsx/data.xlsx` 读取。支持 1～8 个 ASCII 显示字符；普通版、Debug 版和 VC 版共用此设置。
