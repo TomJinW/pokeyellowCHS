@@ -525,7 +525,7 @@ InitOptionsMenu:
 	ld de, OptionMenuCancelText
 	call PlaceString
 	; Render the version independently of the Excel-translated Cancel label.
-	hlcoord SCREEN_WIDTH - 1 - STRLEN(CHS_VERSION), 16
+	hlcoord SCREEN_WIDTH - 2 - STRLEN(CHS_VERSION), 16
 	ld de, OptionMenuVersionText
 	call PlaceString
 	xor a
