@@ -472,7 +472,7 @@ OptionsControl:
 	ld a, [hl]
 	cp $7
 	jr nz, .doNotMoveCursorToPrintOption
-	ld [hl], $5 ;ld [hl], $6 ;ld [hl], $4
+	ld [hl], $6 ; Color is the option immediately above Cancel.
 	scf
 	ret
 .doNotMoveCursorToPrintOption
