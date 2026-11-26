@@ -535,6 +535,10 @@ InitOptionsMenu:
 	hlcoord 2, 16
 	ld de, OptionMenuCancelText
 	call PlaceString
+	; Render the version independently of the Excel-translated Cancel label.
+	hlcoord SCREEN_WIDTH - 1 - STRLEN(CHS_VERSION), 16
+	ld de, OptionMenuVersionText
+	call PlaceString
 	xor a
 	ld [wOptionsCursorLocation], a
 	ld c, 7;ld c, 7 ;ld c, 5 ; the number of options to loop through
@@ -577,3 +581,7 @@ AllOptionsTextDMG:
 
 OptionMenuCancelText:
 	db "CANCEL@"
+
+; Not replaced by the translation workbook.
+OptionMenuVersionText:
+	db CHS_VERSION, "@"
