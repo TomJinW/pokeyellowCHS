@@ -146,6 +146,7 @@ NotEnoughMemoryText:
 
 StartNewGame:
 	ld hl, wd732
+	; Keep the normal intro; SpecialEnterMap enables debug afterwards.
 	res 1, [hl]
 	; fallthrough
 StartNewGameDebug:
@@ -164,6 +165,9 @@ SpecialEnterMap::
 	ld [wd72d], a
 	ld hl, wd732
 	set 0, [hl] ; count play time
+IF DEF(_DEBUG)
+	set 1, [hl] ; Enable debug after the intro or after loading any save.
+ENDC
 	call ResetPlayerSpriteData
 	ld c, 20
 	call DelayFrames
