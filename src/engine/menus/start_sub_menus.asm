@@ -450,7 +450,9 @@ StartMenu_Item::
 	cp $02
 	jp z, .partyMenuNotDisplayed
 	call GBPalWhiteOutWithDelay3
-	call ReloadTilesetTilePatterns
+	; Restore map and sprite tiles in one LCD-off interval, as on party-menu exit.
+	call DisableLCD
+	call LoadTilesetTilePatternData
 	call RestoreScreenTilesAndReloadTilePatterns
 	call RePrintSafariBallText ; CHS_Fix reloading safari steps
 	pop af
