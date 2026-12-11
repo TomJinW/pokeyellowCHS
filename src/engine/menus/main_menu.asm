@@ -109,6 +109,7 @@ MainMenu:
 	ld [wPlayerDirection], a
 	ld c, 10
 	call DelayFrames
+	farcall RefreshSavedMapPointers ; CHS
 	ld a, [wNumHoFTeams]
 	and a
 	jp z, SpecialEnterMap
