@@ -167,6 +167,8 @@ DisplayTitleScreen:
 	ldh a, [hJoyHeld]
 	cp D_UP | SELECT | B_BUTTON
 	jr z, .go_to_main_menu
+	cp D_LEFT | SELECT | B_BUTTON ; CHS: the language menu for saves
+	jr z, .go_to_main_menu
 IF DEF(_DEBUG)
 	and A_BUTTON | SELECT | START
 ELSE
@@ -197,6 +199,10 @@ ENDC
 	and D_UP | SELECT | B_BUTTON
 	cp D_UP | SELECT | B_BUTTON
 	jp z, .doClearSaveDialogue
+	ld a, b
+	and D_LEFT | SELECT | B_BUTTON
+	cp D_LEFT | SELECT | B_BUTTON
+	jp z, .usSaveLanguageMenu ; CHS
 IF DEF(_DEBUG)
 	ld a, b
 	bit BIT_SELECT, a
@@ -206,6 +212,9 @@ IF DEF(_DEBUG)
 ELSE
 	jp MainMenu
 ENDC
+
+.usSaveLanguageMenu
+	farjp USSaveLanguageMenu
 
 .asm_42f0
 ; unreferenced

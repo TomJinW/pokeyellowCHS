@@ -35,7 +35,8 @@ SECTION "Save Data", SRAM
 
 sENGNameMark::ds 1
 sColorPalette::ds 1
-	ds $596
+sUSSaveLanguage:: ds 2 ; CHS: US_SAVE_* and its complement (see engine/menus/us_save.asm)
+	ds $594
 
 sGameData::
 sPlayerName::  ds NAME_LENGTH
