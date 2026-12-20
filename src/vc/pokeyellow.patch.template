@@ -300,18 +300,18 @@ Address = {hex @}
 MotionBEnable0 = 3                    
 MotionBlur0 = 11                       
 ConditionType = 11                     
-ConditionValueA = {dws_ wStringBuffer wStringBuffer+1 wStringBuffer+2 wStringBuffer+3 wStringBuffer+5 wAnimationID  00  wStringBuffer wStringBuffer+1 wStringBuffer+2 wStringBuffer+3 wAnimationID  00  wStringBuffer wStringBuffer+1 wStringBuffer+2 wStringBuffer+3 wAnimationID}             
-ConditionValueB = {dws_ ==            ==              ==              ==              ==              ==            ||  ==            ==              ==              ==              ==            ||  ==            ==              ==              ==              ==          }          
-ConditionValueC = {dws_ "M"           "E"             "G"             "A"             "P"             MEGA_PUNCH    00  "E"           "X"             "P"             "L"             MEGA_PUNCH    00  "S"           "E"             "L"             "F"             MEGA_PUNCH  }          
+ConditionValueA = {dws_ wStringBuffer wStringBuffer+1 wStringBuffer+2 wStringBuffer+3 wAnimationID 00 wStringBuffer wStringBuffer+1 wStringBuffer+2 wStringBuffer+3 wAnimationID 00 wStringBuffer wStringBuffer+1 wStringBuffer+2 wStringBuffer+3 wAnimationID}             
+ConditionValueB = {dws_ == == == == == || == == == == == || == == == == ==}          
+ConditionValueC = {dws_ 0x04 0xFB 0x11 0x2A MEGA_PUNCH 00 0x06 0xC9 0x05 0x34 MEGA_PUNCH 00 0x19 0x30 0x05 0x34 MEGA_PUNCH}          
                                       
 [FPA 001 End@Stop_reducing_move_anim_flashing_Mega_Punch]                         
 Mode = 3                              
 Type = 1                              
 Address = {hex @}                 
 ConditionType = 0                     
-ConditionValueA = {dws_ wStringBuffer wStringBuffer+1 wStringBuffer+2 wStringBuffer+3 wStringBuffer+5 wAnimationID}          
-ConditionValueB = {dws_ ==            ==              ==              ==              ==              ==          }          
-ConditionValueC = {dws_ "M"           "E"             "G"             "A"             "P"             MEGA_PUNCH  }   
+ConditionValueA = {dws_ wStringBuffer wStringBuffer+1 wStringBuffer+2 wStringBuffer+3 wAnimationID}          
+ConditionValueB = {dws_ == == == == ==}          
+ConditionValueC = {dws_ 0x04 0xFB 0x11 0x2A MEGA_PUNCH}   
 
 ;rsm103725   
 ;Mem Write: pc32 = 0x781c5 addr = 0xd086 value = 0x3  
@@ -324,8 +324,8 @@ MotionBEnable0 = 3
 MotionBlur0 = 7                       
 ConditionType = 0                     
 ConditionValueA = {dws_ wStringBuffer wStringBuffer+1 wStringBuffer+2 wStringBuffer+3 wAnimationID}           
-ConditionValueB = {dws_ ==            ==              ==              ==              ==          }           
-ConditionValueC = {dws_ "G"           "U"             "I"             "L"             GUILLOTINE  }           
+ConditionValueB = {dws_ == == == == ==}           
+ConditionValueC = {dws_ 0x07 0x7F 0x10 0xE7 GUILLOTINE}           
                                       
 [FPA 002 End@Stop_reducing_move_anim_flashing_Guillotine]                         
 Mode = 3                              
@@ -333,8 +333,8 @@ Type = 1
 Address = {hex @}               
 ConditionType = 0                     
 ConditionValueA = {dws_ wStringBuffer wStringBuffer+1 wStringBuffer+2 wStringBuffer+3 wAnimationID}           
-ConditionValueB = {dws_ ==            ==              ==              ==              ==          }           
-ConditionValueC = {dws_ "G"           "U"             "I"             "L"             GUILLOTINE  }      
+ConditionValueB = {dws_ == == == == ==}           
+ConditionValueC = {dws_ 0x07 0x7F 0x10 0xE7 GUILLOTINE}      
 
 
 ;rsm142438   
@@ -347,18 +347,18 @@ Address = {hex @}
 MotionBEnable0 = 3                    
 MotionBlur0 = 10                      
 ConditionType = 0                     
-ConditionValueA = {dws_ wStringBuffer wStringBuffer+1 wStringBuffer+2 wStringBuffer+3 wStringBuffer+5 wAnimationID}         
-ConditionValueB = {dws_ ==            ==              ==              ==              ==              ==          }         
-ConditionValueC = {dws_ "M"           "E"             "G"             "A"             "K"             MEGA_KICK   }         
+ConditionValueA = {dws_ wStringBuffer wStringBuffer+1 wStringBuffer+2 wStringBuffer+3 wAnimationID}         
+ConditionValueB = {dws_ == == == == ==}         
+ConditionValueC = {dws_ 0x04 0xFB 0x11 0x2A MEGA_KICK}         
                                       
 [FPA 003 End@Stop_reducing_move_anim_flashing_Mega_Kick]                         
 Mode = 3                              
 Type = 1                              
 Address = {hex @}               
 ConditionType = 0                     
-ConditionValueA = {dws_ wStringBuffer wStringBuffer+1 wStringBuffer+2 wStringBuffer+3 wStringBuffer+5 wAnimationID}            
-ConditionValueB = {dws_ ==            ==              ==              ==              ==              ==          }            
-ConditionValueC = {dws_ "M"           "E"             "G"             "A"             "K"             MEGA_KICK   }    
+ConditionValueA = {dws_ wStringBuffer wStringBuffer+1 wStringBuffer+2 wStringBuffer+3 wAnimationID}            
+ConditionValueB = {dws_ == == == == ==}            
+ConditionValueC = {dws_ 0x04 0xFB 0x11 0x2A MEGA_KICK}    
 
 ;rsm154217   blizzard   
 ;No131                     
@@ -370,8 +370,8 @@ MotionBEnable0 = 3
 MotionBlur0 = 11                         
 ConditionType = 0                         
 ConditionValueA = {dws_ wStringBuffer wStringBuffer+1 wStringBuffer+2 wStringBuffer+3 wAnimationID}                 
-ConditionValueB = {dws_ ==            ==              ==              ==              ==          }                 
-ConditionValueC = {dws_ "B"           "L"             "I"             "Z"             BLIZZARD    }                 
+ConditionValueB = {dws_ == == == == ==}                 
+ConditionValueC = {dws_ 0x05 0x31 0x07 0xF5 BLIZZARD}                 
                                           
 [FPA 004 End@Stop_reducing_move_anim_flashing_Blizzard]                             
 Mode = 3                                  
@@ -379,8 +379,8 @@ Type = 1
 Address = {hex @}                        
 ConditionType = 0                         
 ConditionValueA = {dws_ wStringBuffer wStringBuffer+1 wStringBuffer+2 wStringBuffer+3 wAnimationID}          
-ConditionValueB = {dws_ ==            ==              ==              ==              ==          }          
-ConditionValueC = {dws_ "B"           "L"             "I"             "Z"             BLIZZARD    }          
+ConditionValueB = {dws_ == == == == ==}          
+ConditionValueC = {dws_ 0x05 0x31 0x07 0xF5 BLIZZARD}          
 
 
 
@@ -394,8 +394,8 @@ MotionBEnable0 = 3
 MotionBlur0 = 15                       
 ConditionType = 0                     
 ConditionValueA = {dws_ wStringBuffer wStringBuffer+1 wStringBuffer+2 wStringBuffer+3 wAnimationID}         
-ConditionValueB = {dws_ ==            ==              ==              ==              ==          }         
-ConditionValueC = {dws_ "B"           "U"             "B"             "B"             BUBBLEBEAM  }         
+ConditionValueB = {dws_ == == == == ==}         
+ConditionValueC = {dws_ 0x0D 0xC3 0x0D 0x1E BUBBLEBEAM}         
                                       
 [FPA 005 End@Stop_reducing_move_anim_flashing_Bubblebeam]                         
 Mode = 3                              
@@ -403,8 +403,8 @@ Type = 1
 Address = {hex @}              
 ConditionType = 0                     
 ConditionValueA = {dws_ wStringBuffer wStringBuffer+1 wStringBuffer+2 wStringBuffer+3 wAnimationID}          
-ConditionValueB = {dws_ ==            ==              ==              ==              ==          }          
-ConditionValueC = {dws_ "B"           "U"             "B"             "B"             BUBBLEBEAM  }    
+ConditionValueB = {dws_ == == == == ==}          
+ConditionValueC = {dws_ 0x0D 0xC3 0x0D 0x1E BUBBLEBEAM}    
 
 ;Mem Write: pc32 = 0xc2 addr = 0xcfd1 value = 0x3f
 ;Pallte Write: pc32 =00078e79 00000048 e4         
@@ -416,9 +416,9 @@ Address = {hex @}
 MotionBEnable0 = 3                         
 MotionBlur0 = 6                            
 ConditionType = 0                          
-ConditionValueA = {dws_ wStringBuffer wStringBuffer+1 wStringBuffer+2 wAnimationID}           
-ConditionValueB = {dws_ ==            ==              ==              ==          }                
-ConditionValueC = {dws_ "H"           "Y"             "P"             HYPER_BEAM  }   
+ConditionValueA = {dws_ wStringBuffer wStringBuffer+1 wStringBuffer+2 wStringBuffer+3 wAnimationID}           
+ConditionValueB = {dws_ == == == == ==}                
+ConditionValueC = {dws_ 0x0E 0x0E 0x09 0x77 HYPER_BEAM}   
 
 ;rsm112921       thunderbolt   
 ;15 -- 13  
@@ -431,8 +431,8 @@ MotionBEnable0 = 3
 MotionBlur0 = 13 
 ConditionType = 0                              
 ConditionValueA = {dws_ wStringBuffer wStringBuffer+1 wStringBuffer+2 wStringBuffer+3 wAnimationID}                
-ConditionValueB = {dws_ ==            ==              ==              ==              ==          }                    
-ConditionValueC = {dws_ "T"           "H"             "U"             "N"             THUNDERBOLT }                    
+ConditionValueB = {dws_ == == == == ==}                    
+ConditionValueC = {dws_ 0x0F 0xA6 0x11 0x2A THUNDERBOLT}                    
                                               
 [FPA 007 End@Stop_reducing_move_anim_flashing_Thunderbolt]                                  
 Mode = 3                                       
@@ -440,8 +440,8 @@ Type = 1
 Address = {hex @} 
 ConditionType = 0                  
 ConditionValueA = {dws_ wStringBuffer wStringBuffer+1 wStringBuffer+2 wStringBuffer+3 wAnimationID}  
-ConditionValueB = {dws_ ==            ==              ==              ==              ==          }  
-ConditionValueC = {dws_ "T"           "H"             "U"             "N"             THUNDERBOLT }  
+ConditionValueB = {dws_ == == == == ==}  
+ConditionValueC = {dws_ 0x0F 0xA6 0x11 0x2A THUNDERBOLT}  
 ;
 ;rsm130806      haze   
 ;No40 haze                   
@@ -453,17 +453,17 @@ MotionBEnable0 = 3
 MotionBlur0 = 28                         
 ConditionType = 0                       
 ConditionValueA =  {dws_ wStringBuffer wStringBuffer+1 wStringBuffer+2 wStringBuffer+3 wAnimationID}            
-ConditionValueB =  {dws_ ==            ==              ==              ==              ==          }            
-ConditionValueC =  {dws_ "H"           "A"             "Z"             "E"             HAZE        }            
+ConditionValueB =  {dws_ == == == == ==}            
+ConditionValueC =  {dws_ 0x09 0x28 0x11 0x99 HAZE}            
                                         
 [FPA 008 End@Stop_reducing_move_anim_flashing_Haze_Hyper_Beam]                           
 Mode = 3                                
 Type = 1                                
 Address = {hex @}                      
 ConditionType = 11                       
-ConditionValueA = {dws_ wStringBuffer wStringBuffer+1 wStringBuffer+2 wStringBuffer+3 wAnimationID  00  wStringBuffer wStringBuffer+1 wStringBuffer+2 wAnimationID}          
-ConditionValueB = {dws_ ==            ==              ==              ==              ==            ||  ==            ==              ==              ==          }     
-ConditionValueC = {dws_ "H"           "A"             "Z"             "E"             HAZE          00  "H"           "Y"             "P"             HYPER_BEAM  } 
+ConditionValueA = {dws_ wStringBuffer wStringBuffer+1 wStringBuffer+2 wStringBuffer+3 wAnimationID 00 wStringBuffer wStringBuffer+1 wStringBuffer+2 wStringBuffer+3 wAnimationID}          
+ConditionValueB = {dws_ == == == == == || == == == == ==}     
+ConditionValueC = {dws_ 0x09 0x28 0x11 0x99 HAZE 00 0x0E 0x0E 0x09 0x77 HYPER_BEAM} 
 
 
 ;rsm131656       reflect  
@@ -476,8 +476,8 @@ MotionBEnable0 = 3
 MotionBlur0 = 6                           
 ConditionType = 0                         
 ConditionValueA = {dws_ wStringBuffer wStringBuffer+1 wStringBuffer+2 wStringBuffer+3 wAnimationID}                
-ConditionValueB = {dws_ ==            ==              ==              ==              ==          }               
-ConditionValueC = {dws_ "R"           "E"             "F"             "L"             REFLECT     }               
+ConditionValueB = {dws_ == == == == ==}               
+ConditionValueC = {dws_ 0x07 0xC2 0x0F 0x7E REFLECT}               
                                           
 [FPA 009 End@Stop_reducing_move_anim_flashing_Reflect]                             
 Mode = 3                                  
@@ -485,8 +485,8 @@ Type = 1
 Address = {hex @}                         
 ConditionType = 0                         
 ConditionValueA =  {dws_ wStringBuffer wStringBuffer+1 wStringBuffer+2 wStringBuffer+3 wAnimationID}       
-ConditionValueB =  {dws_ ==            ==              ==              ==              ==          }       
-ConditionValueC =  {dws_ "R"           "E"             "F"             "L"             REFLECT     }  
+ConditionValueB =  {dws_ == == == == ==}       
+ConditionValueC =  {dws_ 0x07 0xC2 0x0F 0x7E REFLECT}  
 
 ;rsm132935       selfdestruct  
 ;No56                  
@@ -498,17 +498,17 @@ MotionBEnable0 = 3
 MotionBlur0 = 11                        
 ConditionType = 0                      
 ConditionValueA = {dws_ wStringBuffer wStringBuffer+1 wStringBuffer+2 wStringBuffer+3 wAnimationID}               
-ConditionValueB = {dws_ ==            ==              ==              ==              ==          }              
-ConditionValueC = {dws_ "S"           "E"             "L"             "F"             SELFDESTRUCT}              
+ConditionValueB = {dws_ == == == == ==}              
+ConditionValueC = {dws_ 0x19 0x30 0x05 0x34 SELFDESTRUCT}              
                                         
 [FPA 010 End@Stop_reducing_move_anim_flashing_Self_Destruct]                          
 Mode = 3                               
 Type = 1                               
 Address = {hex @}                      
 ConditionType = 11                      
-ConditionValueA = {dws_ wStringBuffer wStringBuffer+1 wStringBuffer+2 wStringBuffer+3 wAnimationID  00  wStringBuffer wStringBuffer+1 wStringBuffer+2 wStringBuffer+3 wAnimationID}         
-ConditionValueB = {dws_ ==            ==              ==              ==              ==            ||  ==            ==              ==              ==              ==          }       
-ConditionValueC = {dws_ "S"           "E"             "L"             "F"             MEGA_PUNCH    00  "S"           "E"             "L"             "F"             SELFDESTRUCT}      
+ConditionValueA = {dws_ wStringBuffer wStringBuffer+1 wStringBuffer+2 wStringBuffer+3 wAnimationID 00 wStringBuffer wStringBuffer+1 wStringBuffer+2 wStringBuffer+3 wAnimationID}         
+ConditionValueB = {dws_ == == == == == || == == == == ==}       
+ConditionValueC = {dws_ 0x19 0x30 0x05 0x34 MEGA_PUNCH 00 0x19 0x30 0x05 0x34 SELFDESTRUCT}      
 
 ;rsm013740       explosion  
 ;No76               
@@ -520,14 +520,14 @@ MotionBEnable0 = 3
 MotionBlur0 = 11                      
 ConditionType = 0                     
 ConditionValueA = {dws_ wStringBuffer wStringBuffer+1 wStringBuffer+2 wStringBuffer+3 wAnimationID}            
-ConditionValueB = {dws_ ==            ==              ==              ==              ==          }            
-ConditionValueC = {dws_ "E"           "X"             "P"             "L"             EXPLOSION   }            
+ConditionValueB = {dws_ == == == == ==}            
+ConditionValueC = {dws_ 0x06 0xC9 0x05 0x34 EXPLOSION}            
                                       
 [FPA 011 End@Stop_reducing_move_anim_flashing_Explosion]                         
 Mode = 3                              
 Type = 1                              
 Address = {hex @}            
 ConditionType = 11                     
-ConditionValueA = {dws_ wStringBuffer wStringBuffer+1 wStringBuffer+2 wStringBuffer+3 wAnimationID  00  wStringBuffer wStringBuffer+1 wStringBuffer+2 wStringBuffer+3 wAnimationID}             
-ConditionValueB = {dws_ ==            ==              ==              ==              ==            ||  ==            ==              ==              ==              ==          }            
-ConditionValueC = {dws_ "E"           "X"             "P"             "L"             MEGA_PUNCH    00  "E"           "X"             "P"             "L"             EXPLOSION   }      
+ConditionValueA = {dws_ wStringBuffer wStringBuffer+1 wStringBuffer+2 wStringBuffer+3 wAnimationID 00 wStringBuffer wStringBuffer+1 wStringBuffer+2 wStringBuffer+3 wAnimationID}             
+ConditionValueB = {dws_ == == == == == || == == == == ==}            
+ConditionValueC = {dws_ 0x06 0xC9 0x05 0x34 MEGA_PUNCH 00 0x06 0xC9 0x05 0x34 EXPLOSION}      
